@@ -14012,5 +14012,43 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-01:chart:7974": {
+"d": "2026-12-01",
+"t": "10:01",
+"lane": "chart",
+"c": "7974",
+"n": "任天堂",
+"p0": 8686.0,
+"stop": 8036.14,
+"target": 9180.0,
+"v": "チャート条件クリア（出来高 1.5倍）",
+"url": "",
+"r": {},
+"seq": 7,
+"x": {
+"vol_ratio": 1.52,
+"gap_pct": -3.34,
+"rsi": 49.7,
+"ma25_pct": 0.3,
+"ma75_pct": 2.14,
+"atr_pct": 3.74,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "中立",
+"room_pct": 5.69,
+"new_high": false,
+"rolled": false,
+"days_since_break": 34,
+"market": "悪化",
+"earn_days": 63,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
