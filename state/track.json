@@ -14050,5 +14050,47 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-01:chart:3086": {
+"d": "2026-12-01",
+"t": "13:01",
+"lane": "chart",
+"c": "3086",
+"n": "J.フロント リテイリング",
+"p0": 3195.0,
+"stop": 2968.56,
+"target": 3346.0,
+"v": "チャート条件クリア（出来高 1.5倍）",
+"url": "",
+"r": {},
+"seq": 2,
+"x": {
+"vol_ratio": 1.54,
+"gap_pct": -2.11,
+"rsi": 59.1,
+"ma25_pct": 5.55,
+"ma75_pct": 11.63,
+"atr_pct": 3.54,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "下降",
+"stage": "先行期",
+"room_pct": 4.73,
+"new_high": false,
+"rolled": false,
+"days_since_break": 4,
+"warnings": [
+"下降トレンド",
+"真上に抵抗線（余地+4.7%）"
+],
+"market": "悪化",
+"earn_days": 24,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
