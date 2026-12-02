@@ -14932,5 +14932,43 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-02:chart:4506": {
+"d": "2026-12-02",
+"t": "10:01",
+"lane": "chart",
+"c": "4506",
+"n": "住友ファーマ",
+"p0": 2028.0,
+"stop": 1865.94,
+"target": 2138.5,
+"v": "チャート条件クリア（出来高 1.5倍）",
+"url": "",
+"r": {},
+"seq": 3,
+"x": {
+"vol_ratio": 1.52,
+"gap_pct": 0.75,
+"rsi": 59.0,
+"ma25_pct": 4.02,
+"ma75_pct": 18.61,
+"atr_pct": 4.0,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "中立",
+"room_pct": 5.45,
+"new_high": false,
+"rolled": false,
+"days_since_break": 32,
+"market": "悪化",
+"earn_days": 58,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
