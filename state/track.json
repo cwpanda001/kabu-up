@@ -15685,5 +15685,87 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-03:chart:9532": {
+"d": "2026-12-03",
+"t": "09:45",
+"lane": "chart",
+"c": "9532",
+"n": "大阪ガス",
+"p0": 6242.0,
+"stop": 5946.1,
+"target": 6259.0,
+"v": "チャート条件クリア（出来高 1.7倍）",
+"url": "",
+"r": {},
+"seq": 4,
+"x": {
+"vol_ratio": 1.75,
+"gap_pct": 1.5,
+"rsi": 66.6,
+"ma25_pct": 6.33,
+"ma75_pct": 7.9,
+"atr_pct": 2.37,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "利食い期",
+"room_pct": 0.27,
+"new_high": false,
+"rolled": false,
+"days_since_break": 2,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+0.3%）"
+],
+"market": "悪化",
+"earn_days": 60,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-03:chart:4523": {
+"d": "2026-12-03",
+"t": "09:45",
+"lane": "chart",
+"c": "4523",
+"n": "エーザイ",
+"p0": 5715.0,
+"stop": 5406.66,
+"target": null,
+"v": "チャート条件クリア（出来高 1.6倍）",
+"url": "",
+"r": {},
+"seq": 7,
+"x": {
+"vol_ratio": 1.57,
+"gap_pct": 2.64,
+"rsi": 69.5,
+"ma25_pct": 8.63,
+"ma75_pct": 15.1,
+"atr_pct": 2.7,
+"after_close": false,
+"entry": "様子見（押し目待ち）",
+"trend": "横ばい",
+"stage": "利食い期",
+"new_high": true,
+"rolled": false,
+"days_since_break": 9,
+"warnings": [
+"飛びつき買い注意"
+],
+"market": "悪化",
+"earn_days": 63,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
