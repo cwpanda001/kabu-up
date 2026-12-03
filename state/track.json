@@ -15767,5 +15767,90 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-03:dip:9983": {
+"d": "2026-12-03",
+"t": "10:01",
+"lane": "dip",
+"c": "9983",
+"n": "ファーストリテイリング",
+"p0": 81020.0,
+"stop": 80950.0,
+"target": 85500.0,
+"v": "悪材料なしの急落",
+"url": "",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 2.44,
+"gap_pct": -5.24,
+"rsi": 49.2,
+"ma25_pct": -0.39,
+"ma75_pct": 7.85,
+"atr_pct": 3.2,
+"after_close": false,
+"low_pct": -5.32,
+"bounce": 2.0,
+"idx_gap": 0.91,
+"diff_pt": -6.15,
+"atr_mult": 1.73,
+"trend": "横ばい",
+"stage": "中立",
+"room_pct": 9.47,
+"new_high": false,
+"rolled": false,
+"days_since_break": 20,
+"market": "悪化",
+"earn_days": 42,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0
+}
+}
+},
+"2026-12-03:dip:6098": {
+"d": "2026-12-03",
+"t": "10:01",
+"lane": "dip",
+"c": "6098",
+"n": "リクルートホールディングス",
+"p0": 16950.0,
+"stop": 16930.0,
+"target": 17860.0,
+"v": "悪材料なしの急落",
+"url": "https://www.release.tdnet.info/inbs/140120261202590376.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 1.49,
+"gap_pct": -5.1,
+"rsi": 45.8,
+"ma25_pct": -3.78,
+"ma75_pct": -1.77,
+"atr_pct": 4.43,
+"after_close": false,
+"low_pct": -5.21,
+"bounce": 2.0,
+"idx_gap": 0.91,
+"diff_pt": -6.01,
+"atr_mult": 1.21,
+"trend": "上昇",
+"stage": "中立",
+"room_pct": 7.46,
+"new_high": false,
+"rolled": false,
+"days_since_break": 101,
+"warnings": [
+"25MA下向き"
+],
+"market": "悪化",
+"earn_days": 68,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0
+}
+}
 }
 }
