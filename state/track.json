@@ -15607,5 +15607,83 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-03:chart:4502": {
+"d": "2026-12-03",
+"t": "09:30",
+"lane": "chart",
+"c": "4502",
+"n": "武田薬品工業",
+"p0": 7325.0,
+"stop": 6942.46,
+"target": null,
+"v": "チャート条件クリア（出来高 1.8倍）",
+"url": "",
+"r": {},
+"seq": 7,
+"x": {
+"vol_ratio": 1.81,
+"gap_pct": 2.85,
+"rsi": 67.0,
+"ma25_pct": 6.3,
+"ma75_pct": 17.84,
+"atr_pct": 2.61,
+"after_close": false,
+"entry": "様子見（押し目待ち）",
+"trend": "上昇",
+"stage": "中立",
+"new_high": false,
+"rolled": false,
+"days_since_break": 33,
+"market": "悪化",
+"earn_days": 56,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-03:chart:4519": {
+"d": "2026-12-03",
+"t": "09:30",
+"lane": "chart",
+"c": "4519",
+"n": "中外製薬",
+"p0": 7414.0,
+"stop": 6960.75,
+"target": 7939.0,
+"v": "チャート条件クリア（出来高 1.6倍）",
+"url": "",
+"r": {},
+"seq": 3,
+"x": {
+"vol_ratio": 1.61,
+"gap_pct": 1.51,
+"rsi": 60.5,
+"ma25_pct": 3.82,
+"ma75_pct": 9.55,
+"atr_pct": 3.06,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "下降",
+"stage": "先行期",
+"room_pct": 7.08,
+"new_high": false,
+"rolled": false,
+"days_since_break": 6,
+"warnings": [
+"下降トレンド"
+],
+"market": "悪化",
+"earn_days": 56,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
