@@ -16583,5 +16583,85 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-04:chart:4704": {
+"d": "2026-12-04",
+"t": "11:15",
+"lane": "chart",
+"c": "4704",
+"n": "トレンドマイクロ",
+"p0": 8131.0,
+"stop": 7497.4,
+"target": null,
+"v": "チャート条件クリア（出来高 2.5倍）",
+"url": "",
+"r": {},
+"seq": 5,
+"x": {
+"vol_ratio": 2.5,
+"gap_pct": 1.62,
+"rsi": 69.8,
+"ma25_pct": 11.39,
+"ma75_pct": 21.18,
+"atr_pct": 3.9,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"new_high": true,
+"rolled": false,
+"days_since_break": 3,
+"warnings": [
+"飛びつき買い注意"
+],
+"market": "悪化",
+"earn_days": 82,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-04:dip:7832": {
+"d": "2026-12-04",
+"t": "11:15",
+"lane": "dip",
+"c": "7832",
+"n": "バンダイナムコホールディングス",
+"p0": 6863.0,
+"stop": 6838.0,
+"target": 7228.0,
+"v": "悪材料なしの急落",
+"url": "",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 1.28,
+"gap_pct": -5.05,
+"rsi": 49.6,
+"ma25_pct": -0.46,
+"ma75_pct": 12.31,
+"atr_pct": 4.19,
+"after_close": false,
+"low_pct": -5.4,
+"bounce": 6.0,
+"idx_gap": 2.18,
+"diff_pt": -7.23,
+"atr_mult": 1.27,
+"trend": "上昇",
+"stage": "中立",
+"new_high": false,
+"rolled": false,
+"days_since_break": 36,
+"market": "悪化",
+"earn_days": 62,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0
+}
+}
 }
 }
