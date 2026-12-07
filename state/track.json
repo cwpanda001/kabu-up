@@ -17866,5 +17866,47 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-07:strict:7504": {
+"d": "2026-12-07",
+"t": "17:45",
+"lane": "strict",
+"c": "7504",
+"n": "高速",
+"p0": 6090.0,
+"stop": 5575.15,
+"target": null,
+"v": "特別利益",
+"url": "https://www.release.tdnet.info/inbs/140120261206592306.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 1.02,
+"gap_pct": 0.83,
+"rsi": 68.5,
+"ma25_pct": 11.68,
+"ma75_pct": 23.29,
+"atr_pct": 4.23,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"new_high": true,
+"rolled": false,
+"days_since_break": 9,
+"warnings": [
+"飛びつき買い注意"
+],
+"score": 1,
+"ambiguous": false,
+"ai": false,
+"market": "悪化",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
