@@ -17823,5 +17823,48 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-07:strict:9889": {
+"d": "2026-12-07",
+"t": "17:00",
+"lane": "strict",
+"c": "9889",
+"n": "ＪＢＣＣ ＨＤ",
+"p0": 2169.0,
+"stop": 1958.25,
+"target": 2287.0,
+"v": "自己株式取得",
+"url": "https://www.release.tdnet.info/inbs/140120261207592395.pdf",
+"r": {},
+"seq": 2,
+"x": {
+"vol_ratio": 1.88,
+"gap_pct": -1.81,
+"rsi": 55.2,
+"ma25_pct": 4.64,
+"ma75_pct": 13.57,
+"atr_pct": 4.86,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "中立",
+"room_pct": 5.44,
+"new_high": false,
+"rolled": false,
+"days_since_break": 39,
+"warnings": [
+"25MA下向き"
+],
+"score": 2,
+"ambiguous": false,
+"ai": false,
+"market": "悪化",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
