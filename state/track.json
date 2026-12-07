@@ -17394,5 +17394,94 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-07:strict:4258": {
+"d": "2026-12-07",
+"t": "09:30",
+"lane": "strict",
+"c": "4258",
+"n": "Ｇ－網屋",
+"p0": 7350.0,
+"stop": 6423.61,
+"target": 7410.0,
+"v": "資本業務提携",
+"url": "https://www.release.tdnet.info/inbs/140120261204591984.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 1.86,
+"gap_pct": 2.37,
+"rsi": 69.1,
+"ma25_pct": 27.29,
+"ma75_pct": 33.53,
+"atr_pct": 6.3,
+"after_close": false,
+"entry": "様子見（押し目待ち）",
+"trend": "上昇",
+"stage": "利食い期",
+"room_pct": 0.82,
+"new_high": false,
+"rolled": false,
+"days_since_break": 1,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+0.8%）"
+],
+"score": 2,
+"ambiguous": false,
+"ai": false,
+"market": "悪化",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-07:strict:7818": {
+"d": "2026-12-07",
+"t": "09:30",
+"lane": "strict",
+"c": "7818",
+"n": "トランザクション",
+"p0": 1251.0,
+"stop": 1188.98,
+"target": 1255.0,
+"v": "資本業務提携",
+"url": "https://www.release.tdnet.info/inbs/140120261203591524.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 2.58,
+"gap_pct": 4.34,
+"rsi": 54.2,
+"ma25_pct": 0.84,
+"ma75_pct": 2.23,
+"atr_pct": 2.48,
+"after_close": false,
+"entry": "様子見（押し目待ち）",
+"trend": "横ばい",
+"stage": "利食い期",
+"room_pct": 0.32,
+"new_high": false,
+"rolled": false,
+"days_since_break": 0,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+0.3%）",
+"25MA下向き"
+],
+"score": 2,
+"ambiguous": false,
+"ai": false,
+"market": "悪化",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
