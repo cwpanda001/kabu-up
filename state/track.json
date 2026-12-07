@@ -17908,5 +17908,48 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-07:strict:2612": {
+"d": "2026-12-07",
+"t": "19:30",
+"lane": "strict",
+"c": "2612",
+"n": "かどや製油",
+"p0": 3250.0,
+"stop": 3131.41,
+"target": 3310.0,
+"v": "賛同の意見",
+"url": "https://www.release.tdnet.info/inbs/140120261207592832.pdf",
+"r": {},
+"seq": 6,
+"x": {
+"vol_ratio": 0.27,
+"gap_pct": 0.15,
+"rsi": 65.0,
+"ma25_pct": 3.16,
+"ma75_pct": 19.11,
+"atr_pct": 1.82,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "中立",
+"room_pct": 1.85,
+"new_high": false,
+"rolled": false,
+"days_since_break": 31,
+"warnings": [
+"真上に抵抗線（余地+1.8%）"
+],
+"score": 2,
+"ambiguous": false,
+"ai": false,
+"market": "悪化",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
