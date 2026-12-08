@@ -17951,5 +17951,411 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-08:chart:7267": {
+"d": "2026-12-08",
+"t": "09:15",
+"lane": "chart",
+"c": "7267",
+"n": "本田技研工業",
+"p0": 1875.5,
+"stop": 1787.23,
+"target": 1946.5,
+"v": "チャート条件クリア（出来高 8.4倍）",
+"url": "",
+"r": {},
+"seq": 5,
+"x": {
+"vol_ratio": 8.39,
+"gap_pct": 0.0,
+"rsi": 61.5,
+"ma25_pct": 3.24,
+"ma75_pct": 7.07,
+"atr_pct": 2.35,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"room_pct": 3.79,
+"new_high": false,
+"rolled": false,
+"days_since_break": 8,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+3.8%）"
+],
+"market": "悪化",
+"earn_days": 64,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-08:chart:4901": {
+"d": "2026-12-08",
+"t": "09:15",
+"lane": "chart",
+"c": "4901",
+"n": "富士フイルムホールディングス",
+"p0": 3874.0,
+"stop": 3705.35,
+"target": 3908.0,
+"v": "チャート条件クリア（出来高 8.0倍）",
+"url": "",
+"r": {},
+"seq": 6,
+"x": {
+"vol_ratio": 7.97,
+"gap_pct": 0.0,
+"rsi": 67.4,
+"ma25_pct": 5.56,
+"ma75_pct": 12.23,
+"atr_pct": 2.18,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "利食い期",
+"room_pct": 0.88,
+"new_high": false,
+"rolled": false,
+"days_since_break": 10,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+0.9%）"
+],
+"market": "悪化",
+"earn_days": 58,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-08:chart:3401": {
+"d": "2026-12-08",
+"t": "09:15",
+"lane": "chart",
+"c": "3401",
+"n": "帝人",
+"p0": 1769.5,
+"stop": 1671.16,
+"target": 1772.0,
+"v": "チャート条件クリア（出来高 7.6倍）",
+"url": "",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 7.57,
+"gap_pct": 0.0,
+"rsi": 55.2,
+"ma25_pct": 1.72,
+"ma75_pct": 4.05,
+"atr_pct": 2.78,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "利食い期",
+"room_pct": 0.14,
+"new_high": false,
+"rolled": false,
+"days_since_break": 5,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+0.1%）"
+],
+"market": "悪化",
+"earn_days": 58,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-08:chart:9532": {
+"d": "2026-12-08",
+"t": "09:15",
+"lane": "chart",
+"c": "9532",
+"n": "大阪ガス",
+"p0": 6223.0,
+"stop": 5938.96,
+"target": 6259.0,
+"v": "チャート条件クリア（出来高 7.2倍）",
+"url": "",
+"r": {},
+"seq": 5,
+"x": {
+"vol_ratio": 7.17,
+"gap_pct": 0.0,
+"rsi": 65.3,
+"ma25_pct": 5.17,
+"ma75_pct": 6.99,
+"atr_pct": 2.28,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "利食い期",
+"room_pct": 0.58,
+"new_high": false,
+"rolled": false,
+"days_since_break": 5,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+0.6%）"
+],
+"market": "悪化",
+"earn_days": 55,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-08:chart:8725": {
+"d": "2026-12-08",
+"t": "09:15",
+"lane": "chart",
+"c": "8725",
+"n": "MS&ADインシュアランスグループホールディングス",
+"p0": 5394.0,
+"stop": 5102.77,
+"target": null,
+"v": "チャート条件クリア（出来高 7.1倍）",
+"url": "",
+"r": {},
+"seq": 4,
+"x": {
+"vol_ratio": 7.08,
+"gap_pct": 0.0,
+"rsi": 56.0,
+"ma25_pct": 2.25,
+"ma75_pct": 5.12,
+"atr_pct": 2.7,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"new_high": false,
+"rolled": false,
+"days_since_break": 9,
+"warnings": [
+"飛びつき買い注意"
+],
+"market": "悪化",
+"earn_days": 66,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-08:chart:4506": {
+"d": "2026-12-08",
+"t": "09:15",
+"lane": "chart",
+"c": "4506",
+"n": "住友ファーマ",
+"p0": 2003.5,
+"stop": 1858.05,
+"target": 2138.5,
+"v": "チャート条件クリア（出来高 6.9倍）",
+"url": "",
+"r": {},
+"seq": 4,
+"x": {
+"vol_ratio": 6.85,
+"gap_pct": 0.0,
+"rsi": 56.2,
+"ma25_pct": 2.23,
+"ma75_pct": 14.94,
+"atr_pct": 3.63,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "中立",
+"room_pct": 6.74,
+"new_high": false,
+"rolled": false,
+"days_since_break": 36,
+"market": "悪化",
+"earn_days": 52,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-08:chart:4452": {
+"d": "2026-12-08",
+"t": "09:15",
+"lane": "chart",
+"c": "4452",
+"n": "花王",
+"p0": 4181.0,
+"stop": 4002.98,
+"target": null,
+"v": "チャート条件クリア（出来高 6.1倍）",
+"url": "",
+"r": {},
+"seq": 5,
+"x": {
+"vol_ratio": 6.15,
+"gap_pct": 0.0,
+"rsi": 66.8,
+"ma25_pct": 4.0,
+"ma75_pct": 12.4,
+"atr_pct": 2.13,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "中立",
+"new_high": false,
+"rolled": false,
+"days_since_break": 22,
+"market": "悪化",
+"earn_days": 63,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-08:chart:2503": {
+"d": "2026-12-08",
+"t": "09:15",
+"lane": "chart",
+"c": "2503",
+"n": "キリンホールディングス",
+"p0": 3203.0,
+"stop": 3041.8,
+"target": null,
+"v": "チャート条件クリア（出来高 5.9倍）",
+"url": "",
+"r": {},
+"seq": 6,
+"x": {
+"vol_ratio": 5.95,
+"gap_pct": 0.0,
+"rsi": 59.3,
+"ma25_pct": 2.92,
+"ma75_pct": 7.76,
+"atr_pct": 2.52,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"new_high": false,
+"rolled": false,
+"days_since_break": 3,
+"warnings": [
+"飛びつき買い注意"
+],
+"market": "悪化",
+"earn_days": 65,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-08:chart:5401": {
+"d": "2026-12-08",
+"t": "09:15",
+"lane": "chart",
+"c": "5401",
+"n": "日本製鉄",
+"p0": 697.7,
+"stop": 671.06,
+"target": 699.8,
+"v": "チャート条件クリア（出来高 5.8倍）",
+"url": "",
+"r": {},
+"seq": 4,
+"x": {
+"vol_ratio": 5.84,
+"gap_pct": 0.0,
+"rsi": 57.8,
+"ma25_pct": 1.86,
+"ma75_pct": 3.56,
+"atr_pct": 1.91,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "中立",
+"room_pct": 0.3,
+"new_high": false,
+"rolled": false,
+"days_since_break": 91,
+"warnings": [
+"真上に抵抗線（余地+0.3%）"
+],
+"market": "悪化",
+"earn_days": 58,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-08:chart:9022": {
+"d": "2026-12-08",
+"t": "09:15",
+"lane": "chart",
+"c": "9022",
+"n": "東海旅客鉄道",
+"p0": 4396.0,
+"stop": 4181.53,
+"target": 4430.0,
+"v": "チャート条件クリア（出来高 5.8倍）",
+"url": "",
+"r": {},
+"seq": 5,
+"x": {
+"vol_ratio": 5.83,
+"gap_pct": 0.0,
+"rsi": 57.4,
+"ma25_pct": 0.55,
+"ma75_pct": 9.88,
+"atr_pct": 2.44,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "利食い期",
+"room_pct": 0.77,
+"new_high": false,
+"rolled": false,
+"days_since_break": 17,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+0.8%）"
+],
+"market": "悪化",
+"earn_days": 55,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
