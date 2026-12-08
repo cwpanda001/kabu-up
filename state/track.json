@@ -18399,5 +18399,45 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-08:dip:9009": {
+"d": "2026-12-08",
+"t": "13:15",
+"lane": "dip",
+"c": "9009",
+"n": "京成電鉄",
+"p0": 1533.0,
+"stop": 1533.0,
+"target": 1615.0,
+"v": "悪材料なしの急落",
+"url": "",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 0.7,
+"gap_pct": -5.08,
+"rsi": 50.6,
+"ma25_pct": -0.06,
+"ma75_pct": 8.36,
+"atr_pct": 2.94,
+"after_close": false,
+"low_pct": -5.08,
+"bounce": 0.0,
+"idx_gap": 0.11,
+"diff_pt": -5.19,
+"atr_mult": 1.82,
+"trend": "上昇",
+"stage": "中立",
+"new_high": false,
+"rolled": false,
+"days_since_break": 20,
+"market": "悪化",
+"earn_days": 59,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0
+}
+}
 }
 }
