@@ -18439,5 +18439,48 @@
 "atr_stop": 2.0
 }
 }
+},
+"2026-12-08:strict:9658": {
+"d": "2026-12-08",
+"t": "16:01",
+"lane": "strict",
+"c": "9658",
+"n": "ビジ太田昭和",
+"p0": 1603.0,
+"stop": 1501.67,
+"target": 1683.0,
+"v": "資本業務提携／自己株式取得",
+"url": "https://www.release.tdnet.info/inbs/140120261208592938.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 0.95,
+"gap_pct": 0.75,
+"rsi": 62.3,
+"ma25_pct": 2.04,
+"ma75_pct": 24.48,
+"atr_pct": 3.16,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "中立",
+"room_pct": 4.99,
+"new_high": false,
+"rolled": false,
+"days_since_break": 35,
+"warnings": [
+"真上に抵抗線（余地+5.0%）"
+],
+"score": 2,
+"ambiguous": false,
+"ai": false,
+"market": "悪化",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
