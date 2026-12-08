@@ -18357,5 +18357,47 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-08:chart:5101": {
+"d": "2026-12-08",
+"t": "09:30",
+"lane": "chart",
+"c": "5101",
+"n": "横浜ゴム",
+"p0": 7134.0,
+"stop": 6607.22,
+"target": 7280.0,
+"v": "チャート条件クリア（出来高 1.5倍）",
+"url": "",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 1.54,
+"gap_pct": 1.03,
+"rsi": 52.3,
+"ma25_pct": 0.92,
+"ma75_pct": 1.31,
+"atr_pct": 3.69,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"room_pct": 2.05,
+"new_high": false,
+"rolled": false,
+"days_since_break": 8,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+2.0%）"
+],
+"market": "悪化",
+"earn_days": 73,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
