@@ -19788,5 +19788,46 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-10:chart:8766": {
+"d": "2026-12-10",
+"t": "09:45",
+"lane": "chart",
+"c": "8766",
+"n": "東京海上ホールディングス",
+"p0": 597.4,
+"stop": 564.32,
+"target": 612.3,
+"v": "チャート条件クリア（出来高 1.8倍）",
+"url": "",
+"r": {},
+"seq": 6,
+"x": {
+"vol_ratio": 1.78,
+"gap_pct": 1.37,
+"rsi": 54.7,
+"ma25_pct": 0.95,
+"ma75_pct": 7.98,
+"atr_pct": 2.77,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "中立",
+"room_pct": 2.49,
+"new_high": false,
+"rolled": false,
+"days_since_break": 28,
+"warnings": [
+"真上に抵抗線（余地+2.5%）"
+],
+"market": "悪化",
+"earn_days": 62,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
