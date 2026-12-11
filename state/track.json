@@ -21392,5 +21392,48 @@
 "atr_stop": 2.0
 }
 }
+},
+"2026-12-11:dip:4704": {
+"d": "2026-12-11",
+"t": "10:01",
+"lane": "dip",
+"c": "4704",
+"n": "トレンドマイクロ",
+"p0": 7834.0,
+"stop": 7827.0,
+"target": 8370.0,
+"v": "悪材料なしの急落",
+"url": "",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 2.16,
+"gap_pct": -6.4,
+"rsi": 52.6,
+"ma25_pct": 3.79,
+"ma75_pct": 13.6,
+"atr_pct": 4.57,
+"after_close": false,
+"low_pct": -6.49,
+"bounce": 1.0,
+"idx_gap": -2.16,
+"diff_pt": -4.25,
+"atr_mult": 1.5,
+"trend": "上昇",
+"stage": "利食い期",
+"new_high": false,
+"rolled": false,
+"days_since_break": 8,
+"warnings": [
+"飛びつき買い注意"
+],
+"market": "悪化",
+"earn_days": 75,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0
+}
+}
 }
 }
