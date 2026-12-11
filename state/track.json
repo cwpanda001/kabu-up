@@ -21435,5 +21435,50 @@
 "atr_stop": 2.0
 }
 }
+},
+"2026-12-11:dip:2531": {
+"d": "2026-12-11",
+"t": "10:15",
+"lane": "dip",
+"c": "2531",
+"n": "宝ホールディングス",
+"p0": 2615.5,
+"stop": 2615.5,
+"target": 2756.5,
+"v": "悪材料なしの急落",
+"url": "https://www.release.tdnet.info/inbs/140120261210594570.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 1.03,
+"gap_pct": -5.12,
+"rsi": 41.2,
+"ma25_pct": -5.74,
+"ma75_pct": -1.07,
+"atr_pct": 4.9,
+"after_close": false,
+"low_pct": -5.12,
+"bounce": 0.0,
+"idx_gap": -1.87,
+"diff_pt": -3.24,
+"atr_mult": 1.1,
+"trend": "上昇",
+"stage": "中立",
+"room_pct": 3.59,
+"new_high": false,
+"rolled": false,
+"days_since_break": 64,
+"warnings": [
+"真上に抵抗線（余地+3.6%）",
+"25MA下向き"
+],
+"market": "悪化",
+"earn_days": 63,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0
+}
+}
 }
 }
