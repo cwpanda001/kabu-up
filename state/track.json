@@ -21480,5 +21480,90 @@
 "atr_stop": 2.0
 }
 }
+},
+"2026-12-11:strict:9622": {
+"d": "2026-12-11",
+"t": "15:30",
+"lane": "strict",
+"c": "9622",
+"n": "スペース",
+"p0": 1536.0,
+"stop": 1489.94,
+"target": 1614.0,
+"v": "方向未確認",
+"url": "https://www.release.tdnet.info/inbs/140120261210594330.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 1.12,
+"gap_pct": 1.25,
+"rsi": 66.6,
+"ma25_pct": 4.63,
+"ma75_pct": 7.15,
+"atr_pct": 1.5,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "下降",
+"stage": "先行期",
+"room_pct": 5.08,
+"new_high": false,
+"rolled": false,
+"days_since_break": 9,
+"warnings": [
+"下降トレンド"
+],
+"score": 1,
+"ambiguous": true,
+"ai": false,
+"market": "悪化",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-11:strict:3474": {
+"d": "2026-12-11",
+"t": "15:30",
+"lane": "strict",
+"c": "3474",
+"n": "Ｇ－Ｇ－ＦＡＣ",
+"p0": 851.0,
+"stop": 792.64,
+"target": null,
+"v": "特別利益",
+"url": "https://www.release.tdnet.info/inbs/140120261211594921.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 0.52,
+"gap_pct": 0.24,
+"rsi": 67.5,
+"ma25_pct": 9.66,
+"ma75_pct": 29.98,
+"atr_pct": 3.43,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"new_high": false,
+"rolled": false,
+"days_since_break": 16,
+"warnings": [
+"飛びつき買い注意"
+],
+"score": 1,
+"ambiguous": false,
+"ai": false,
+"market": "悪化",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
