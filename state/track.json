@@ -23197,5 +23197,49 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-15:dip:4506": {
+"d": "2026-12-15",
+"t": "13:01",
+"lane": "dip",
+"c": "4506",
+"n": "住友ファーマ",
+"p0": 1866.5,
+"stop": 1865.0,
+"target": 1965.0,
+"v": "悪材料なしの急落",
+"url": "",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 1.53,
+"gap_pct": -5.01,
+"rsi": 45.6,
+"ma25_pct": -4.29,
+"ma75_pct": 5.08,
+"atr_pct": 4.46,
+"after_close": false,
+"low_pct": -5.09,
+"bounce": 2.0,
+"idx_gap": -0.86,
+"diff_pt": -4.15,
+"atr_mult": 1.18,
+"trend": "上昇",
+"stage": "中立",
+"room_pct": 14.57,
+"new_high": false,
+"rolled": false,
+"days_since_break": 41,
+"warnings": [
+"25MA下向き"
+],
+"market": "悪化",
+"earn_days": 45,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0
+}
+}
 }
 }
