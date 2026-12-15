@@ -23241,5 +23241,90 @@
 "atr_stop": 2.0
 }
 }
+},
+"2026-12-15:strict:3823": {
+"d": "2026-12-15",
+"t": "16:01",
+"lane": "strict",
+"c": "3823",
+"n": "ＷＨＹ ＨＯＷ ＤＯ",
+"p0": 41.0,
+"stop": 35.91,
+"target": 45.0,
+"v": "上方修正",
+"url": "https://www.release.tdnet.info/inbs/140120261211595594.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 2.79,
+"gap_pct": -4.65,
+"rsi": 57.9,
+"ma25_pct": 8.12,
+"ma75_pct": 11.78,
+"atr_pct": 6.21,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "利食い期",
+"room_pct": 9.76,
+"new_high": false,
+"rolled": false,
+"days_since_break": 9,
+"warnings": [
+"飛びつき買い注意"
+],
+"score": 3,
+"ambiguous": false,
+"ai": false,
+"market": "悪化",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-15:strict:4258": {
+"d": "2026-12-15",
+"t": "16:01",
+"lane": "strict",
+"c": "4258",
+"n": "Ｇ－網屋",
+"p0": 7950.0,
+"stop": 6953.3,
+"target": null,
+"v": "特別利益",
+"url": "https://www.release.tdnet.info/inbs/140120261215596664.pdf",
+"r": {},
+"seq": 2,
+"x": {
+"vol_ratio": 0.75,
+"gap_pct": 1.79,
+"rsi": 70.0,
+"ma25_pct": 26.62,
+"ma75_pct": 37.69,
+"atr_pct": 6.27,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"new_high": false,
+"rolled": false,
+"days_since_break": 5,
+"warnings": [
+"飛びつき買い注意"
+],
+"score": 1,
+"ambiguous": false,
+"ai": false,
+"market": "悪化",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
