@@ -23936,5 +23936,46 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-16:dip:3099": {
+"d": "2026-12-16",
+"t": "09:30",
+"lane": "dip",
+"c": "3099",
+"n": "三越伊勢丹ホールディングス",
+"p0": 1654.5,
+"stop": 1643.5,
+"target": 1781.0,
+"v": "悪材料なしの急落",
+"url": "",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 2.77,
+"gap_pct": -7.1,
+"rsi": 36.7,
+"ma25_pct": -9.39,
+"ma75_pct": -4.9,
+"atr_pct": 4.39,
+"after_close": false,
+"low_pct": -7.72,
+"bounce": 8.0,
+"idx_gap": -2.95,
+"diff_pt": -4.16,
+"atr_mult": 1.74,
+"trend": "横ばい",
+"stage": "先行期",
+"room_pct": 17.86,
+"new_high": false,
+"rolled": false,
+"days_since_break": 26,
+"market": "悪化",
+"earn_days": 43,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0
+}
+}
 }
 }
