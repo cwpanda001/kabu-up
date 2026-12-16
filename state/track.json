@@ -23977,5 +23977,86 @@
 "atr_stop": 2.0
 }
 }
+},
+"2026-12-16:chart:9202": {
+"d": "2026-12-16",
+"t": "09:45",
+"lane": "chart",
+"c": "9202",
+"n": "ANAホールディングス",
+"p0": 3530.0,
+"stop": 3369.83,
+"target": null,
+"v": "チャート条件クリア（出来高 1.7倍）",
+"url": "",
+"r": {},
+"seq": 5,
+"x": {
+"vol_ratio": 1.71,
+"gap_pct": 2.02,
+"rsi": 69.8,
+"ma25_pct": 6.05,
+"ma75_pct": 13.84,
+"atr_pct": 2.27,
+"after_close": false,
+"entry": "様子見（押し目待ち）",
+"trend": "横ばい",
+"stage": "利食い期",
+"new_high": true,
+"rolled": false,
+"days_since_break": 2,
+"warnings": [
+"飛びつき買い注意"
+],
+"market": "悪化",
+"earn_days": 43,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-16:chart:3382": {
+"d": "2026-12-16",
+"t": "09:45",
+"lane": "chart",
+"c": "3382",
+"n": "セブン&アイ・ホールディングス",
+"p0": 2200.5,
+"stop": 2107.19,
+"target": 2262.0,
+"v": "チャート条件クリア（出来高 1.6倍）",
+"url": "",
+"r": {},
+"seq": 7,
+"x": {
+"vol_ratio": 1.58,
+"gap_pct": -0.61,
+"rsi": 52.1,
+"ma25_pct": 0.12,
+"ma75_pct": 4.72,
+"atr_pct": 2.12,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "中立",
+"room_pct": 2.79,
+"new_high": false,
+"rolled": false,
+"days_since_break": 32,
+"warnings": [
+"真上に抵抗線（余地+2.8%）"
+],
+"market": "悪化",
+"earn_days": 22,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
