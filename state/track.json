@@ -24098,5 +24098,48 @@
 "atr_stop": 2.0
 }
 }
+},
+"2026-12-16:dip:4911": {
+"d": "2026-12-16",
+"t": "14:15",
+"lane": "dip",
+"c": "4911",
+"n": "資生堂",
+"p0": 3973.0,
+"stop": 3968.0,
+"target": 4184.0,
+"v": "悪材料なしの急落",
+"url": "https://www.release.tdnet.info/inbs/140120261210594839.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 0.76,
+"gap_pct": -5.04,
+"rsi": 41.7,
+"ma25_pct": -6.81,
+"ma75_pct": 5.14,
+"atr_pct": 4.23,
+"after_close": false,
+"low_pct": -5.16,
+"bounce": 2.0,
+"idx_gap": -0.68,
+"diff_pt": -4.36,
+"atr_mult": 1.26,
+"trend": "下降",
+"stage": "先行期",
+"new_high": false,
+"rolled": false,
+"days_since_break": 26,
+"warnings": [
+"下降トレンド"
+],
+"market": "悪化",
+"earn_days": 55,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0
+}
+}
 }
 }
