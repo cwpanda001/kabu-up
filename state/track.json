@@ -24058,5 +24058,45 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-16:dip:9766": {
+"d": "2026-12-16",
+"t": "10:45",
+"lane": "dip",
+"c": "9766",
+"n": "コナミグループ",
+"p0": 29285.0,
+"stop": 29210.0,
+"target": 31210.0,
+"v": "悪材料なしの急落",
+"url": "",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 2.3,
+"gap_pct": -6.17,
+"rsi": 46.1,
+"ma25_pct": -4.04,
+"ma75_pct": 14.42,
+"atr_pct": 4.14,
+"after_close": false,
+"low_pct": -6.41,
+"bounce": 4.0,
+"idx_gap": -2.73,
+"diff_pt": -3.44,
+"atr_mult": 1.59,
+"trend": "横ばい",
+"stage": "中立",
+"new_high": false,
+"rolled": false,
+"days_since_break": 31,
+"market": "悪化",
+"earn_days": 43,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0
+}
+}
 }
 }
