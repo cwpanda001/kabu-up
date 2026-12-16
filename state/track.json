@@ -24336,5 +24336,49 @@
 "atr_stop": 2.0
 }
 }
+},
+"2026-12-16:strict:9413": {
+"d": "2026-12-16",
+"t": "17:01",
+"lane": "strict",
+"c": "9413",
+"n": "テレ東ＨＤ",
+"p0": 3805.0,
+"stop": 3629.46,
+"target": 3880.0,
+"v": "自己株式の取得",
+"url": "https://www.release.tdnet.info/inbs/140120261216597840.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 1.05,
+"gap_pct": -1.3,
+"rsi": 62.9,
+"ma25_pct": 3.88,
+"ma75_pct": 9.82,
+"atr_pct": 2.31,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "利食い期",
+"room_pct": 1.97,
+"new_high": false,
+"rolled": false,
+"days_since_break": 3,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+2.0%）"
+],
+"score": 2,
+"ambiguous": false,
+"ai": false,
+"market": "悪化",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
