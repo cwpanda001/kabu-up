@@ -24831,5 +24831,48 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-17:strict:3131": {
+"d": "2026-12-17",
+"t": "15:45",
+"lane": "strict",
+"c": "3131",
+"n": "シンデンハイテク",
+"p0": 7800.0,
+"stop": 6760.12,
+"target": 9050.0,
+"v": "株式分割",
+"url": "https://www.release.tdnet.info/inbs/140120261207592358.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 1.22,
+"gap_pct": 4.7,
+"rsi": 62.6,
+"ma25_pct": 14.06,
+"ma75_pct": 15.92,
+"atr_pct": 6.67,
+"after_close": true,
+"entry": "様子見（押し目待ち）",
+"trend": "横ばい",
+"stage": "利食い期",
+"room_pct": 16.03,
+"new_high": false,
+"rolled": false,
+"days_since_break": 0,
+"warnings": [
+"飛びつき買い注意"
+],
+"score": 2,
+"ambiguous": true,
+"ai": false,
+"market": "注意",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
