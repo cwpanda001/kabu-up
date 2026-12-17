@@ -24874,5 +24874,49 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-17:strict:3921": {
+"d": "2026-12-17",
+"t": "16:15",
+"lane": "strict",
+"c": "3921",
+"n": "ネオジャパン",
+"p0": 1711.0,
+"stop": 1597.46,
+"target": 1712.0,
+"v": "自己株式の取得",
+"url": "https://www.release.tdnet.info/inbs/140120261217598600.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 0.77,
+"gap_pct": -1.61,
+"rsi": 51.2,
+"ma25_pct": 0.07,
+"ma75_pct": 3.61,
+"atr_pct": 3.32,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"room_pct": 0.06,
+"new_high": false,
+"rolled": false,
+"days_since_break": 2,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+0.1%）"
+],
+"score": 2,
+"ambiguous": false,
+"ai": false,
+"market": "注意",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
