@@ -24423,5 +24423,372 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-17:strict:153A": {
+"d": "2026-12-17",
+"t": "09:15",
+"lane": "strict",
+"c": "153A",
+"n": "Ｇ－カウリス",
+"p0": 2384.0,
+"stop": 1984.18,
+"target": 2710.0,
+"v": "増配",
+"url": "https://www.release.tdnet.info/inbs/140120261217598072.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 3.68,
+"gap_pct": 0.0,
+"rsi": 55.6,
+"ma25_pct": 6.12,
+"ma75_pct": 14.14,
+"atr_pct": 8.39,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "利食い期",
+"room_pct": 13.67,
+"new_high": false,
+"rolled": false,
+"days_since_break": 2,
+"warnings": [
+"飛びつき買い注意"
+],
+"score": 3,
+"ambiguous": true,
+"ai": false,
+"market": "悪化",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-17:chart:2531": {
+"d": "2026-12-17",
+"t": "09:15",
+"lane": "chart",
+"c": "2531",
+"n": "宝ホールディングス",
+"p0": 2759.0,
+"stop": 2522.07,
+"target": 3235.0,
+"v": "チャート条件クリア（出来高 8.7倍）",
+"url": "",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 8.75,
+"gap_pct": 0.0,
+"rsi": 50.4,
+"ma25_pct": 0.53,
+"ma75_pct": 3.25,
+"atr_pct": 4.29,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"room_pct": 17.25,
+"new_high": false,
+"rolled": false,
+"days_since_break": 1,
+"warnings": [
+"飛びつき買い注意",
+"25MA下向き"
+],
+"market": "悪化",
+"earn_days": 57,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-17:chart:9064": {
+"d": "2026-12-17",
+"t": "09:15",
+"lane": "chart",
+"c": "9064",
+"n": "ヤマトホールディングス",
+"p0": 2336.0,
+"stop": 2228.55,
+"target": 2384.0,
+"v": "チャート条件クリア（出来高 8.3倍）",
+"url": "",
+"r": {},
+"seq": 5,
+"x": {
+"vol_ratio": 8.26,
+"gap_pct": 0.0,
+"rsi": 55.3,
+"ma25_pct": 0.68,
+"ma75_pct": 9.76,
+"atr_pct": 2.3,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"room_pct": 2.05,
+"new_high": false,
+"rolled": false,
+"days_since_break": 11,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+2.1%）"
+],
+"market": "悪化",
+"earn_days": 46,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-17:chart:2282": {
+"d": "2026-12-17",
+"t": "09:15",
+"lane": "chart",
+"c": "2282",
+"n": "日本ハム",
+"p0": 2050.5,
+"stop": 1965.33,
+"target": 2065.33,
+"v": "チャート条件クリア（出来高 7.1倍）",
+"url": "",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 7.15,
+"gap_pct": 0.0,
+"rsi": 50.2,
+"ma25_pct": 0.27,
+"ma75_pct": 0.37,
+"atr_pct": 2.08,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "下降",
+"stage": "先行期",
+"room_pct": 0.72,
+"new_high": false,
+"rolled": false,
+"warnings": [
+"下降トレンド",
+"真上に抵抗線（余地+0.7%）"
+],
+"market": "悪化",
+"earn_days": 46,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-17:chart:9602": {
+"d": "2026-12-17",
+"t": "09:15",
+"lane": "chart",
+"c": "9602",
+"n": "東宝",
+"p0": 1912.0,
+"stop": 1802.86,
+"target": null,
+"v": "チャート条件クリア（出来高 6.8倍）",
+"url": "",
+"r": {},
+"seq": 7,
+"x": {
+"vol_ratio": 6.83,
+"gap_pct": 0.0,
+"rsi": 60.3,
+"ma25_pct": 2.7,
+"ma75_pct": 12.29,
+"atr_pct": 2.85,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "中立",
+"new_high": false,
+"rolled": false,
+"days_since_break": 24,
+"market": "悪化",
+"earn_days": 28,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-17:chart:5101": {
+"d": "2026-12-17",
+"t": "09:15",
+"lane": "chart",
+"c": "5101",
+"n": "横浜ゴム",
+"p0": 7576.0,
+"stop": 7073.69,
+"target": 7596.0,
+"v": "チャート条件クリア（出来高 6.4倍）",
+"url": "",
+"r": {},
+"seq": 3,
+"x": {
+"vol_ratio": 6.4,
+"gap_pct": 0.0,
+"rsi": 59.9,
+"ma25_pct": 4.42,
+"ma75_pct": 7.56,
+"atr_pct": 3.32,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"room_pct": 0.26,
+"new_high": false,
+"rolled": false,
+"days_since_break": 3,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+0.3%）"
+],
+"market": "悪化",
+"earn_days": 64,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-17:chart:2269": {
+"d": "2026-12-17",
+"t": "09:15",
+"lane": "chart",
+"c": "2269",
+"n": "明治ホールディングス",
+"p0": 4791.0,
+"stop": 4583.73,
+"target": 4876.0,
+"v": "チャート条件クリア（出来高 6.0倍）",
+"url": "",
+"r": {},
+"seq": 8,
+"x": {
+"vol_ratio": 6.0,
+"gap_pct": 0.0,
+"rsi": 58.6,
+"ma25_pct": 1.87,
+"ma75_pct": 7.9,
+"atr_pct": 2.16,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "中立",
+"room_pct": 1.77,
+"new_high": false,
+"rolled": false,
+"days_since_break": 21,
+"warnings": [
+"真上に抵抗線（余地+1.8%）"
+],
+"market": "悪化",
+"earn_days": 63,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-17:chart:3402": {
+"d": "2026-12-17",
+"t": "09:15",
+"lane": "chart",
+"c": "3402",
+"n": "東レ",
+"p0": 1436.5,
+"stop": 1357.01,
+"target": 1529.5,
+"v": "チャート条件クリア（出来高 5.8倍）",
+"url": "",
+"r": {},
+"seq": 4,
+"x": {
+"vol_ratio": 5.75,
+"gap_pct": 0.0,
+"rsi": 56.8,
+"ma25_pct": 2.1,
+"ma75_pct": 10.88,
+"atr_pct": 2.77,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "利食い期",
+"room_pct": 6.47,
+"new_high": false,
+"rolled": false,
+"days_since_break": 2,
+"warnings": [
+"飛びつき買い注意"
+],
+"market": "悪化",
+"earn_days": 55,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-17:chart:9009": {
+"d": "2026-12-17",
+"t": "09:15",
+"lane": "chart",
+"c": "9009",
+"n": "京成電鉄",
+"p0": 1567.5,
+"stop": 1489.77,
+"target": 1647.5,
+"v": "チャート条件クリア（出来高 4.6倍）",
+"url": "",
+"r": {},
+"seq": 8,
+"x": {
+"vol_ratio": 4.64,
+"gap_pct": 0.0,
+"rsi": 54.1,
+"ma25_pct": 0.16,
+"ma75_pct": 9.07,
+"atr_pct": 2.48,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "中立",
+"room_pct": 5.1,
+"new_high": false,
+"rolled": false,
+"days_since_break": 27,
+"market": "悪化",
+"earn_days": 50,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
