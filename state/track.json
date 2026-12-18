@@ -25562,5 +25562,49 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-18:strict:2700": {
+"d": "2026-12-18",
+"t": "16:15",
+"lane": "strict",
+"c": "2700",
+"n": "木徳神糧",
+"p0": 1832.0,
+"stop": 1790.25,
+"target": 1835.0,
+"v": "自己株式の取得",
+"url": "https://www.release.tdnet.info/inbs/140120261216597992.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 0.81,
+"gap_pct": 0.16,
+"rsi": 64.9,
+"ma25_pct": 2.58,
+"ma75_pct": 4.1,
+"atr_pct": 1.14,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "下降",
+"stage": "先行期",
+"room_pct": 0.16,
+"new_high": false,
+"rolled": false,
+"days_since_break": 405,
+"warnings": [
+"下降トレンド",
+"真上に抵抗線（余地+0.2%）"
+],
+"score": 2,
+"ambiguous": false,
+"ai": false,
+"market": "注意",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
