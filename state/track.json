@@ -25155,5 +25155,168 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-18:chart:8802": {
+"d": "2026-12-18",
+"t": "09:15",
+"lane": "chart",
+"c": "8802",
+"n": "三菱地所",
+"p0": 4135.0,
+"stop": 3910.91,
+"target": 4177.0,
+"v": "チャート条件クリア（出来高 7.4倍）",
+"url": "",
+"r": {},
+"seq": 6,
+"x": {
+"vol_ratio": 7.38,
+"gap_pct": 0.0,
+"rsi": 56.4,
+"ma25_pct": 1.98,
+"ma75_pct": 8.07,
+"atr_pct": 2.71,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "下降",
+"stage": "先行期",
+"room_pct": 1.02,
+"new_high": false,
+"rolled": false,
+"days_since_break": 31,
+"warnings": [
+"下降トレンド",
+"真上に抵抗線（余地+1.0%）"
+],
+"market": "注意",
+"earn_days": 53,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-18:chart:9531": {
+"d": "2026-12-18",
+"t": "09:15",
+"lane": "chart",
+"c": "9531",
+"n": "東京ガス",
+"p0": 6929.0,
+"stop": 6606.9,
+"target": 7552.0,
+"v": "チャート条件クリア（出来高 6.0倍）",
+"url": "",
+"r": {},
+"seq": 5,
+"x": {
+"vol_ratio": 6.04,
+"gap_pct": 0.0,
+"rsi": 53.7,
+"ma25_pct": 0.44,
+"ma75_pct": 7.1,
+"atr_pct": 2.32,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "利食い期",
+"room_pct": 8.99,
+"new_high": false,
+"rolled": false,
+"days_since_break": 13,
+"warnings": [
+"飛びつき買い注意"
+],
+"market": "注意",
+"earn_days": 47,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-18:chart:8804": {
+"d": "2026-12-18",
+"t": "09:15",
+"lane": "chart",
+"c": "8804",
+"n": "東京建物",
+"p0": 3363.0,
+"stop": 3231.97,
+"target": 3448.0,
+"v": "チャート条件クリア（出来高 5.3倍）",
+"url": "",
+"r": {},
+"seq": 2,
+"x": {
+"vol_ratio": 5.32,
+"gap_pct": 0.0,
+"rsi": 51.2,
+"ma25_pct": 0.19,
+"ma75_pct": 1.51,
+"atr_pct": 1.95,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "中立",
+"room_pct": 2.53,
+"new_high": false,
+"rolled": false,
+"warnings": [
+"真上に抵抗線（余地+2.5%）"
+],
+"market": "注意",
+"earn_days": 55,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-18:chart:9735": {
+"d": "2026-12-18",
+"t": "09:15",
+"lane": "chart",
+"c": "9735",
+"n": "セコム",
+"p0": 7553.0,
+"stop": 7226.69,
+"target": null,
+"v": "チャート条件クリア（出来高 4.3倍）",
+"url": "",
+"r": {},
+"seq": 9,
+"x": {
+"vol_ratio": 4.31,
+"gap_pct": 0.0,
+"rsi": 55.7,
+"ma25_pct": 0.42,
+"ma75_pct": 10.21,
+"atr_pct": 2.16,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "下降",
+"stage": "先行期",
+"new_high": false,
+"rolled": false,
+"days_since_break": 18,
+"warnings": [
+"下降トレンド"
+],
+"market": "注意",
+"earn_days": 54,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
