@@ -25402,5 +25402,165 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-18:chart:9434": {
+"d": "2026-12-18",
+"t": "15:46",
+"lane": "chart",
+"c": "9434",
+"n": "ソフトバンク",
+"p0": 245.9,
+"stop": 236.89,
+"target": 248.9,
+"v": "チャート条件クリア（出来高 1.6倍）",
+"url": "",
+"r": {},
+"seq": 3,
+"x": {
+"vol_ratio": 1.63,
+"gap_pct": 0.82,
+"rsi": 58.5,
+"ma25_pct": 2.06,
+"ma75_pct": 2.06,
+"atr_pct": 1.83,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"room_pct": 1.22,
+"new_high": false,
+"rolled": false,
+"days_since_break": 10,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+1.2%）"
+],
+"market": "注意",
+"earn_days": 53,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-18:chart:8252": {
+"d": "2026-12-18",
+"t": "15:46",
+"lane": "chart",
+"c": "8252",
+"n": "丸井グループ",
+"p0": 2866.0,
+"stop": 2781.07,
+"target": 2972.5,
+"v": "チャート条件クリア（出来高 1.6倍）",
+"url": "",
+"r": {},
+"seq": 2,
+"x": {
+"vol_ratio": 1.62,
+"gap_pct": 0.88,
+"rsi": 53.5,
+"ma25_pct": 0.14,
+"ma75_pct": 0.93,
+"atr_pct": 1.48,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "中立",
+"room_pct": 3.72,
+"new_high": false,
+"rolled": false,
+"warnings": [
+"真上に抵抗線（余地+3.7%）"
+],
+"market": "注意",
+"earn_days": 53,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-18:chart:8253": {
+"d": "2026-12-18",
+"t": "15:46",
+"lane": "chart",
+"c": "8253",
+"n": "クレディセゾン",
+"p0": 4732.0,
+"stop": 4501.85,
+"target": 4768.0,
+"v": "チャート条件クリア（出来高 1.6倍）",
+"url": "",
+"r": {},
+"seq": 2,
+"x": {
+"vol_ratio": 1.57,
+"gap_pct": 1.76,
+"rsi": 56.2,
+"ma25_pct": 0.67,
+"ma75_pct": 5.59,
+"atr_pct": 2.43,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "追随期",
+"room_pct": 0.76,
+"new_high": false,
+"rolled": true,
+"days_since_break": 23,
+"warnings": [
+"真上に抵抗線（余地+0.8%）"
+],
+"market": "注意",
+"earn_days": 56,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-18:chart:4452": {
+"d": "2026-12-18",
+"t": "15:46",
+"lane": "chart",
+"c": "4452",
+"n": "花王",
+"p0": 4117.0,
+"stop": 3939.75,
+"target": null,
+"v": "チャート条件クリア（出来高 1.6倍）",
+"url": "",
+"r": {},
+"seq": 7,
+"x": {
+"vol_ratio": 1.55,
+"gap_pct": 0.73,
+"rsi": 54.7,
+"ma25_pct": 0.11,
+"ma75_pct": 8.83,
+"atr_pct": 2.15,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "中立",
+"new_high": false,
+"rolled": false,
+"days_since_break": 30,
+"market": "注意",
+"earn_days": 53,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
