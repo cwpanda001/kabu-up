@@ -25318,5 +25318,89 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-18:chart:3401": {
+"d": "2026-12-18",
+"t": "09:46",
+"lane": "chart",
+"c": "3401",
+"n": "帝人",
+"p0": 1738.0,
+"stop": 1645.83,
+"target": 1742.5,
+"v": "チャート条件クリア（出来高 2.8倍）",
+"url": "",
+"r": {},
+"seq": 2,
+"x": {
+"vol_ratio": 2.81,
+"gap_pct": 2.06,
+"rsi": 51.3,
+"ma25_pct": 0.1,
+"ma75_pct": 2.28,
+"atr_pct": 2.65,
+"after_close": false,
+"entry": "様子見（押し目待ち）",
+"trend": "下降",
+"stage": "先行期",
+"room_pct": 0.26,
+"new_high": false,
+"rolled": false,
+"warnings": [
+"下降トレンド",
+"真上に抵抗線（余地+0.3%）",
+"25MA下向き"
+],
+"market": "注意",
+"earn_days": 48,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-18:chart:4568": {
+"d": "2026-12-18",
+"t": "09:46",
+"lane": "chart",
+"c": "4568",
+"n": "第一三共",
+"p0": 2934.5,
+"stop": 2766.09,
+"target": 2958.0,
+"v": "チャート条件クリア（出来高 1.8倍）",
+"url": "",
+"r": {},
+"seq": 5,
+"x": {
+"vol_ratio": 1.79,
+"gap_pct": 2.39,
+"rsi": 53.6,
+"ma25_pct": 1.79,
+"ma75_pct": 4.09,
+"atr_pct": 2.87,
+"after_close": false,
+"entry": "様子見（押し目待ち）",
+"trend": "上昇",
+"stage": "利食い期",
+"room_pct": 0.8,
+"new_high": false,
+"rolled": false,
+"days_since_break": 0,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+0.8%）"
+],
+"market": "注意",
+"earn_days": 42,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
