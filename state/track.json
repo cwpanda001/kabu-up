@@ -26976,5 +26976,90 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-22:chart:7270": {
+"d": "2026-12-22",
+"t": "09:30",
+"lane": "chart",
+"c": "7270",
+"n": "SUBARU",
+"p0": 2860.5,
+"stop": 2721.62,
+"target": 2881.5,
+"v": "チャート条件クリア（出来高 1.5倍）",
+"url": "",
+"r": {},
+"seq": 6,
+"x": {
+"vol_ratio": 1.52,
+"gap_pct": 2.58,
+"rsi": 59.2,
+"ma25_pct": 3.37,
+"ma75_pct": 6.65,
+"atr_pct": 2.43,
+"after_close": false,
+"entry": "様子見（押し目待ち）",
+"trend": "上昇",
+"stage": "利食い期",
+"room_pct": 0.73,
+"new_high": false,
+"rolled": false,
+"days_since_break": 1,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+0.7%）",
+"25MA下向き"
+],
+"market": "注意",
+"earn_days": 45,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
+},
+"2026-12-22:chart:5401": {
+"d": "2026-12-22",
+"t": "09:30",
+"lane": "chart",
+"c": "5401",
+"n": "日本製鉄",
+"p0": 687.8,
+"stop": 664.54,
+"target": 699.8,
+"v": "チャート条件クリア（出来高 1.5倍）",
+"url": "",
+"r": {},
+"seq": 5,
+"x": {
+"vol_ratio": 1.51,
+"gap_pct": 0.53,
+"rsi": 53.8,
+"ma25_pct": 0.49,
+"ma75_pct": 1.97,
+"atr_pct": 1.69,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "中立",
+"room_pct": 1.74,
+"new_high": false,
+"rolled": false,
+"days_since_break": 101,
+"warnings": [
+"真上に抵抗線（余地+1.7%）",
+"25MA下向き"
+],
+"market": "注意",
+"earn_days": 44,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
