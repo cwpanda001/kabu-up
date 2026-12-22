@@ -27148,5 +27148,49 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-22:strict:4725": {
+"d": "2026-12-22",
+"t": "16:01",
+"lane": "strict",
+"c": "4725",
+"n": "ＣＡＣＨＤ",
+"p0": 2063.0,
+"stop": 2002.96,
+"target": 2080.0,
+"v": "特別利益",
+"url": "https://www.release.tdnet.info/inbs/140120261222500569.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 0.89,
+"gap_pct": 1.28,
+"rsi": 62.1,
+"ma25_pct": 3.06,
+"ma75_pct": 4.98,
+"atr_pct": 1.46,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"room_pct": 0.82,
+"new_high": false,
+"rolled": false,
+"days_since_break": 0,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+0.8%）"
+],
+"score": 1,
+"ambiguous": false,
+"ai": false,
+"market": "注意",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
