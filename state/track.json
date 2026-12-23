@@ -27843,5 +27843,49 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-23:strict:4102": {
+"d": "2026-12-23",
+"t": "10:01",
+"lane": "strict",
+"c": "4102",
+"n": "丸尾カルシウム",
+"p0": 1478.0,
+"stop": 1454.22,
+"target": 1480.0,
+"v": "特別利益",
+"url": "https://www.release.tdnet.info/inbs/140120261217598621.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 4.33,
+"gap_pct": 0.82,
+"rsi": 60.1,
+"ma25_pct": 1.58,
+"ma75_pct": 1.91,
+"atr_pct": 0.8,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "下降",
+"stage": "先行期",
+"room_pct": 0.14,
+"new_high": false,
+"rolled": false,
+"days_since_break": 0,
+"warnings": [
+"下降トレンド",
+"真上に抵抗線（余地+0.1%）"
+],
+"score": 1,
+"ambiguous": false,
+"ai": false,
+"market": "注意",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
