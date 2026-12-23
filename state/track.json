@@ -27802,5 +27802,46 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-23:chart:9432": {
+"d": "2026-12-23",
+"t": "09:45",
+"lane": "chart",
+"c": "9432",
+"n": "日本電信電話",
+"p0": 179.4,
+"stop": 173.5,
+"target": 180.1,
+"v": "チャート条件クリア（出来高 1.7倍）",
+"url": "",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 1.7,
+"gap_pct": -0.11,
+"rsi": 65.8,
+"ma25_pct": 3.99,
+"ma75_pct": 4.09,
+"atr_pct": 1.64,
+"after_close": false,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "中立",
+"room_pct": 0.39,
+"new_high": false,
+"rolled": false,
+"days_since_break": 31,
+"warnings": [
+"真上に抵抗線（余地+0.4%）"
+],
+"market": "注意",
+"earn_days": 43,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
