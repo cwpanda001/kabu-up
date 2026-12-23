@@ -27974,5 +27974,50 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-23:strict:4552": {
+"d": "2026-12-23",
+"t": "16:01",
+"lane": "strict",
+"c": "4552",
+"n": "ＪＣＲファーマ",
+"p0": 566.0,
+"stop": 521.76,
+"target": 582.0,
+"v": "資本業務提携",
+"url": "https://www.release.tdnet.info/inbs/140120261223501689.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 0.91,
+"gap_pct": -0.18,
+"rsi": 59.1,
+"ma25_pct": 7.07,
+"ma75_pct": 9.2,
+"atr_pct": 3.91,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"room_pct": 2.83,
+"new_high": false,
+"rolled": false,
+"days_since_break": 1,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+2.8%）"
+],
+"score": 2,
+"ambiguous": false,
+"ai": false,
+"market": "注意",
+"earn_days": 35,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
