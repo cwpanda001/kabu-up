@@ -28753,5 +28753,48 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-24:strict:1967": {
+"d": "2026-12-24",
+"t": "16:01",
+"lane": "strict",
+"c": "1967",
+"n": "ヤマト",
+"p0": 2324.0,
+"stop": 2229.6,
+"target": 2513.0,
+"v": "特別利益",
+"url": "https://www.release.tdnet.info/inbs/140120261224502854.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 1.18,
+"gap_pct": -1.82,
+"rsi": 58.9,
+"ma25_pct": 3.54,
+"ma75_pct": 6.74,
+"atr_pct": 2.03,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "上昇",
+"stage": "利食い期",
+"room_pct": 8.13,
+"new_high": false,
+"rolled": false,
+"days_since_break": 4,
+"warnings": [
+"飛びつき買い注意"
+],
+"score": 1,
+"ambiguous": false,
+"ai": false,
+"market": "良好",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
