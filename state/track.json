@@ -29608,5 +29608,49 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-25:strict:4586": {
+"d": "2026-12-25",
+"t": "15:30",
+"lane": "strict",
+"c": "4586",
+"n": "メドレックス",
+"p0": 150.0,
+"stop": 110.3,
+"target": 150.0,
+"v": "方向未確認",
+"url": "https://www.release.tdnet.info/inbs/140120261225503751.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 0.52,
+"gap_pct": -5.66,
+"rsi": 59.7,
+"ma25_pct": 22.11,
+"ma75_pct": 96.44,
+"atr_pct": 13.23,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "利食い期",
+"room_pct": 0.0,
+"new_high": false,
+"rolled": false,
+"days_since_break": 6,
+"warnings": [
+"飛びつき買い注意",
+"真上に抵抗線（余地+0.0%）"
+],
+"score": 1,
+"ambiguous": true,
+"ai": false,
+"market": "良好",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
