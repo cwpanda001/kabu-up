@@ -29652,5 +29652,48 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-25:strict:7347": {
+"d": "2026-12-25",
+"t": "16:01",
+"lane": "strict",
+"c": "7347",
+"n": "マーキュリアＨＤ",
+"p0": 835.0,
+"stop": 815.32,
+"target": 840.0,
+"v": "資本業務提携",
+"url": "https://www.release.tdnet.info/inbs/140120261225503241.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 1.68,
+"gap_pct": 0.0,
+"rsi": 60.4,
+"ma25_pct": 0.69,
+"ma75_pct": 3.34,
+"atr_pct": 1.18,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "先行期",
+"room_pct": 0.6,
+"new_high": false,
+"rolled": false,
+"days_since_break": 21,
+"warnings": [
+"真上に抵抗線（余地+0.6%）"
+],
+"score": 2,
+"ambiguous": false,
+"ai": false,
+"market": "良好",
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
