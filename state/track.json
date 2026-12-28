@@ -30420,5 +30420,49 @@
 "vol_min": 1.5
 }
 }
+},
+"2026-12-28:strict:9075": {
+"d": "2026-12-28",
+"t": "15:30",
+"lane": "strict",
+"c": "9075",
+"n": "福山運",
+"p0": 6660.0,
+"stop": 6320.88,
+"target": 7020.0,
+"v": "特別利益",
+"url": "https://www.release.tdnet.info/inbs/140120261228504564.pdf",
+"r": {},
+"seq": 1,
+"x": {
+"vol_ratio": 0.32,
+"gap_pct": 0.0,
+"rsi": 54.7,
+"ma25_pct": 2.42,
+"ma75_pct": 4.7,
+"atr_pct": 2.55,
+"after_close": true,
+"entry": "エントリー候補",
+"trend": "横ばい",
+"stage": "利食い期",
+"room_pct": 5.41,
+"new_high": false,
+"rolled": false,
+"days_since_break": 5,
+"warnings": [
+"飛びつき買い注意"
+],
+"score": 1,
+"ambiguous": false,
+"ai": false,
+"market": "良好",
+"earn_days": 43,
+"cfg": {
+"rsi_max": 70,
+"max_gap": 5.0,
+"atr_stop": 2.0,
+"vol_min": 1.5
+}
+}
 }
 }
